@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Shaiva.Live</RootNamespace>
+    <ApplicationManifest>..\..\src\Shaiva.Shell\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Shaiva.Hands\Shaiva.Hands.csproj" />
+  </ItemGroup>
+</Project>

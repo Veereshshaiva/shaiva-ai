@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>ShaivaCore</AssemblyName>
+    <ApplicationIcon>..\..\assets\shaiva.ico</ApplicationIcon>
+    <RootNamespace>Shaiva.Service</RootNamespace>
+    <ApplicationManifest>..\Shaiva.Shell\app.manifest</ApplicationManifest>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <TieredPGO>false</TieredPGO>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="org.k2fsa.sherpa.onnx" Version="2.0.4" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.*" />
+    <ProjectReference Include="..\Shaiva.Core\Shaiva.Core.csproj" />
+    <ProjectReference Include="..\Shaiva.Hands\Shaiva.Hands.csproj" />
+    <InternalsVisibleTo Include="Shaiva.Tests" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>ShaivaSettings</AssemblyName>
+    <ApplicationIcon>..\..\assets\shaiva.ico</ApplicationIcon>
+    <RootNamespace>Shaiva.Control</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>..\Shaiva.Shell\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="..\..\assets\fonts\Anek.ttf" Link="Anek.ttf" />
+    <PackageReference Include="QRCoder" Version="1.*" />
+    <ProjectReference Include="..\Shaiva.Core\Shaiva.Core.csproj" />
+  </ItemGroup>
+</Project>

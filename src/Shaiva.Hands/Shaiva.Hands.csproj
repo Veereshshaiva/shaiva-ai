@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Shaiva.Hands</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Interop.UIAutomationClient" Version="10.*" />
+    <ProjectReference Include="..\Shaiva.Core\Shaiva.Core.csproj" />
+  </ItemGroup>
+</Project>

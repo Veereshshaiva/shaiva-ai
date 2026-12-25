@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><AssemblyName>shaiva-cli</AssemblyName><RootNamespace>Shaiva.Cli</RootNamespace></PropertyGroup>
+  <ItemGroup><ProjectReference Include="..\Shaiva.Core\Shaiva.Core.csproj" /></ItemGroup>
+</Project>
